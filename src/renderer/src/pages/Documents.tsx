@@ -27,7 +27,7 @@ const DocDeleteModal = (): JSX.Element => {
         </form>
         <h3 className="font-base text-2xl">Delete Document</h3>
         <div className="flex flex-col gap-5">
-         <p>Do you really want to delete name.pdf ? </p>
+          <p>Do you really want to delete name.pdf ? </p>
           <button
             // disabled={isDocUploading}
             // type="submit"
@@ -114,8 +114,10 @@ const DocOverview = ({ title, docId }: DocOverviewProps): JSX.Element => {
         </Link>
       </div>
       <Trash2
-      onClick={() => document.getElementById('doc_delete_modal').showModal()}
-       width={20} className="cursor-pointer" />
+        onClick={() => document.getElementById('doc_delete_modal').showModal()}
+        width={20}
+        className="cursor-pointer"
+      />
     </div>
   )
 }
@@ -172,7 +174,7 @@ const Documents = (): JSX.Element => {
   return (
     <>
       <DocUploadModal />
-      <DocDeleteModal/>
+      <DocDeleteModal />
       {docs ? <DocumentsLayout /> : <UploadFirstDocLayout />}
     </>
   )
